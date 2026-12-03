@@ -1,0 +1,32 @@
+body {
+    background-image: url(../kepek/GTA6_hatter.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: pricedown;
+    color: white;
+}
+
+.kozep {
+    width: 80%;
+    margin: 0 auto;
+    background-color: rgb(231, 146, 67);
+}
+
+.cimkep {
+    width: 200px;
+}
+
+@font-face {
+    font-family: pricedown;
+    src: url(pricedown.ttf);
+}
+
+a {
+    font-size: 50px;
+    color: white;
+    text-decoration: none; 
+}
+
+a:hover {
+    color: blueviolet;
+}
