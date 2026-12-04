@@ -68,3 +68,8 @@ h1, h2 {
 #karakter_kepek{
 	margin: 0px auto;
 }
+.jobbra {
+    float: right;
+    width: 200px;
+}
+
