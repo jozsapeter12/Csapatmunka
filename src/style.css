@@ -30,3 +30,8 @@ a {
 a:hover {
     color: blueviolet;
 }
+
+.jobbra {
+    float: right;
+    width: 200px;
+}
