@@ -30,3 +30,21 @@ a {
 a:hover {
     color: blueviolet;
 }
+
+#karakterek_cim{
+    font-size: 45px;
+}
+
+#lucia{
+    width: 400px;
+    margin: 0px auto;
+}
+
+#jason{
+    width: 400px;
+    margin: 0px auto;
+}
+
+#karakter_kepek{
+	margin: 0px auto;
+}
