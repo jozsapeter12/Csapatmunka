@@ -73,3 +73,30 @@ h1, h2 {
     width: 200px;
 }
 
+.szöveg {
+    background-color: blueviolet;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: justify;
+    display: flow-root;
+    width: 70%;
+    border-radius: 10px;
+    float: right;
+    margin-bottom: 50px;
+}
+
+.szöveg p {
+    margin-right: 300px;
+}
+
+.szöveg-balra {
+    background-color: blueviolet;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: justify;
+    display: flow-root;
+    width: 70%;
+    border-radius: 10px;
+    float: left;
+    margin-bottom: 300px;
+}
