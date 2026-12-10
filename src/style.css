@@ -56,19 +56,14 @@ h1, h2 {
     font-size: 45px;
 }
 
-#lucia{
-    width: 400px;
-    margin: 0px auto;
+.karakterkep{
+    width: 300px;
+    margin: 0px 15px 15px 15px;
+    float: left;
+    border: 5px solid blueviolet;
+    border-radius: 10px;
 }
 
-#jason{
-    width: 400px;
-    margin: 0px auto;
-}
-
-#karakter_kepek{
-	margin: 0px auto;
-}
 .jobbra {
     float: right;
     width: 200px;
@@ -95,3 +90,12 @@ h1, h2 {
     margin: 0px;
 }
 
+.karakter_leiras{
+    font-size: 22px;
+    margin: 0px 15px;
+}
+
+.nagycim{
+    font-size: 38px;
+    text-align: center;
+}
