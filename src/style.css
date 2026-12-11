@@ -53,15 +53,16 @@ h1, h2 {
 }
 
 #karakterek_cim{
-    font-size: 45px;
+    font-size: 55px;
+    text-align: center;
 }
 
 .karakterkep{
     width: 300px;
     margin: 0px 15px 15px 15px;
     float: left;
-    border: 5px solid blueviolet;
-    border-radius: 10px;
+    border: 2px solid white;
+    border-radius: 30px;
 }
 
 .jobbra {
@@ -125,4 +126,18 @@ h1, h2 {
 .nagycim{
     font-size: 38px;
     text-align: center;
+}
+
+.karakterek_keret{
+    width: 80%;
+    margin: 15px auto;
+    background-color: blueviolet;
+    border-radius: 10px;
+    border: 2px solid white;
+    display: flow-root;
+    border-right: 10px solid rgb(86, 42, 124);
+}
+
+img:hover{
+    transform: scale(1.03);
 }
