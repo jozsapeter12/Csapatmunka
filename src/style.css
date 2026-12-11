@@ -71,7 +71,7 @@ h1, h2 {
 
 .szöveg {
     background-color: blueviolet;
-    border: 2px solid black;
+    border: 2px solid white;
     padding: 10px;
     text-align: justify;
     display: flow-root;
@@ -79,6 +79,7 @@ h1, h2 {
     border-radius: 10px;
     float: right;
     margin-bottom: 50px;
+    margin-right: 20px;
 }
 
 .szöveg p {
@@ -87,14 +88,19 @@ h1, h2 {
 
 .szöveg-balra {
     background-color: blueviolet;
-    border: 2px solid black;
+    border: 2px solid white;
     padding: 10px;
     text-align: justify;
     display: flow-root;
     width: 70%;
     border-radius: 10px;
     float: left;
-    margin-bottom: 300px;
+    margin-bottom: 50px;
+    margin-left: 20px;
+}
+
+.szöveg-balra p {
+    margin-right: 300px;
 }
 .indexszoveg {
     font-size: 18px;
