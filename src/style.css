@@ -36,7 +36,7 @@ h1, h2 {
     border-bottom: 3px solid white;
     border-right: 3px solid white;
     border-radius: 0 0 20px 0;
-    width: 670px;
+    width: 1000px;
     padding: 10px 0px;
     background-color: blueviolet;
 }
@@ -52,12 +52,12 @@ h1, h2 {
     background-color: rgb(231, 146, 67);
 }
 
-#karakterek_cim{
+.cim{
     font-size: 55px;
     text-align: center;
 }
 
-.karakterkep{
+.kepkeret{
     width: 300px;
     margin: 0px 15px 15px 15px;
     float: left;
@@ -146,4 +146,36 @@ h1, h2 {
 
 img:hover{
     transform: scale(1.03);
+}
+
+#mapkep{
+    width: 600px;
+    float: left;
+}
+
+#map_leiras{
+    font-size: 25px;
+    margin: 0px 20px;
+    background-color: blueviolet;
+    border-radius: 10px;
+    border: 2px solid white;
+    border-right: 10px solid rgb(86, 42, 124);
+    padding: 15px;
+    display: flex;
+}
+
+#kepek_cim{
+    clear: both;
+    font-size: 36px;
+    text-align: center;
+}
+
+.kep_bal{
+    width: 600px;
+    float: left;
+}
+
+.kep_jobb{
+    width: 600px;
+    float: right;
 }
