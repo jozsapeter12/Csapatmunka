@@ -147,3 +147,15 @@ h1, h2 {
 img:hover{
     transform: scale(1.03);
 }
+
+.kepjobbra {
+    float: right;
+    width: 200px;
+    margin-top: -50px;
+}
+
+.kepjobbra-2 {
+    float: right;
+    width: 200px;
+    margin-top: -25px;
+}
