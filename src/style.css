@@ -13,8 +13,10 @@ body {
     display: flow-root;
 }
 
-.cimkep {
-    width: 200px;
+.indexkep {
+    width: 250px;
+    float: left;
+    padding: 10px;
 }
 
 @font-face {
@@ -36,7 +38,7 @@ h1, h2 {
     border-bottom: 3px solid white;
     border-right: 3px solid white;
     border-radius: 0 0 20px 0;
-    width: 670px;
+    width: 1300px;
     padding: 10px 0px;
     background-color: blueviolet;
 }
@@ -117,6 +119,25 @@ h1, h2 {
     background-color: blueviolet;
     border-radius: 10px;
     border: 2px solid white;
+    display: flow-root;
+}
+
+.indexszovegdobozbal {
+    width: 90%;
+    margin: 25px auto 25px 10px;
+    padding: 5px 15px;
+    background-color: blueviolet;
+    border-radius: 10px;
+    border: 2px solid white;
+}
+
+.indexszovegdobozjobb {
+    width: 90%;
+    margin: 25px 10px 25px auto;
+    padding: 5px 15px;
+    background-color: blueviolet;
+    border-radius: 10px;
+    border: 2px solid white;
 }
 
 .indexszovegdoboz h2 {
@@ -146,4 +167,8 @@ h1, h2 {
 
 img:hover{
     transform: scale(1.03);
+}
+
+.indexh2 {
+    margin-left: 30px;
 }
